@@ -127,11 +127,14 @@
       email 類型請使用 mailto:your@email.com
     */
     const LINKS = [
-      { name: "單字庫", url: "https://plus-pro-max-ultra.github.io/Shinnigammi-vocab/", type: "vocabulary" },
-      { name: "新版記帳", url: "https://bookkeeping-6d539.web.app", type: "ledger" },
-      { name: "健康登錄", url: "https://bloodflash-2e075.web.app/", type: "health" },
+      { name: "單字庫", url: "https://plus-pro-max-ultra.github.io/Shinnigammi-vocab/", type: "word" },
+      { name: "新版記帳", url: "https://bookkeeping-6d539.web.app", type: "bookkeeping" },
+      { name: "報告文件", url: "https://plus-pro-max-ultra.github.io/documents/", type: "reports" },
+      { name: "小說網站", url: "https://plus-pro-max-ultra.github.io/webnovel/", type: "novel" },
       { name: "內部網站", url: "https://plus-pro-max-ultra.github.io/remote-journal/", type: "preview" },
       { name: "官方網站", url: "https://journal-for-far.pages.dev", type: "website" },
+
+      { name: "健康登錄", url: "https://bloodflash-2e075.web.app/", type: "health" },
 
       { name: "消費記帳", url: "https://script.google.com/macros/s/AKfycbyDveN_OzLM3nVAhiSTxr3EJi6mfutYlt4_rDMjfj563gj3uAVdVv0U2O8RoLizlnSN/exec", type: "ledger" },      
       { name: "控制中心", url: "https://plus-pro-max-ultra.github.io/control-center/", type: "control" },
@@ -163,6 +166,11 @@
       database: '<ellipse cx="12" cy="5" rx="8" ry="2.8"/><path d="M4 5v14c0 1.5 3.6 2.8 8 2.8s8-1.3 8-2.8V5M4 12c0 1.5 3.6 2.8 8 2.8s8-1.3 8-2.8M4 18c0 1.5 3.6 2.8 8 2.8s8-1.3 8-2.8"/>',
       vocabulary: '<path d="M12 6.5C9.5 4.7 6.5 4.3 3 5v14c3.5-.7 6.5-.3 9 1.5 2.5-1.8 5.5-2.2 9-1.5V5c-3.5-.7-6.5-.3-9 1.5Z"/><path d="M12 6.5v14M6 9c1.6-.2 3 .1 4.2.8M6 12c1.6-.2 3 .1 4.2.8M14 9c1.3-.7 2.7-1 4-.8M14 12c1.3-.7 2.7-1 4-.8M6 16h4M14 16h4"/>',
       generic: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/>'
+      reports: `<path d="M11 6h18l8 8v28H11z"/><path d="M29 6v9h8M17 21h14M17 26h14"/><path d="M18 36v-5M24 36v-9M30 36v-12"/>`,
+      bookkeeping: `<rect x="7" y="6" width="29" height="36" rx="3"/><path d="M13 15h16M13 22h12M13 29h9"/><path d="m27 34 10-10 4 4-10 10-5 1zM35 26l4 4"/>`,
+      word: `<rect x="6" y="8" width="36" height="32" rx="4"/><path d="M13 32l7-17 7 17M16 26h8"/><path d="M31 19h6M31 24h6M31 29h4"/>`,
+      
+    
     };
 
     document.title = `${BRAND.name} — Personal Links`;
